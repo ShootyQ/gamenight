@@ -42,13 +42,14 @@ jobs:
         run: |
           curl -fSL -o node-v24.24.0-win-x64.zip https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip
           python3 package-win.py node-v24.24.0-win-x64.zip
-          ls -lh ../Family-Game-Night-Windows.zip
+          mv ../Family-Game-Night-Windows.zip Family-Game-Night-Windows.zip
+          ls -lh Family-Game-Night-Windows.zip
 
       - name: Upload workflow artifact
         uses: actions/upload-artifact@v4
         with:
           name: Family-Game-Night-Windows
-          path: ../Family-Game-Night-Windows.zip
+          path: Family-Game-Night-Windows.zip
           if-no-files-found: error
 
       - name: Publish GitHub Release
@@ -63,9 +64,9 @@ jobs:
           fi
 
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" ../Family-Game-Night-Windows.zip --clobber
+            gh release upload "$TAG" Family-Game-Night-Windows.zip --clobber
           else
-            gh release create "$TAG" ../Family-Game-Night-Windows.zip \
+            gh release create "$TAG" Family-Game-Night-Windows.zip \
               --title "Family Game Night $TAG (Windows x64)" \
               --notes "Portable Windows x64 package for Family Game Night (Explain Yourself!, The Price Is Probably Wrong, Trivia Night).
 
