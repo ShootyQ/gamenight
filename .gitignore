@@ -1,0 +1,10 @@
+node_modules/
+dist/
+game.cjs
+*.sqlite*
+*.db*
+.env*
+.npmrc
+*.log
+*.zip
+*.exe
