@@ -1,0 +1,662 @@
+.stars {
+  align-items: center;
+  transform: translateX(0.1em);
+  top: -0.53em;
+  gap: 0.14em;
+}
+.stars span {
+  font: 0.34em/1 Bungee;
+  color: #ffe443;
+  text-shadow:
+    0 0.065em #e9741e,
+    0 0.12em #34076c;
+  letter-spacing: 0.045em;
+}
+.letters div:first-child {
+  transform: scaleX(1.09);
+}
+.hub,
+.market {
+  text-align: center;
+}
+.hub {
+  max-width: 1080px;
+}
+.hub > h2 {
+  font: clamp(34px, 5vw, 66px) Bungee;
+  margin: 6px auto 30px;
+  text-shadow: 0 6px #4e1bab;
+}
+.games,
+.setup,
+.joinPanel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.poster {
+  overflow: hidden;
+  position: relative;
+  flex-direction: column;
+  gap: 20px;
+  padding: 28px 12px;
+  border: 3px solid #eb9bff;
+  border-radius: 28px;
+  background:
+    repeating-conic-gradient(
+      from 30deg,
+      #ffffff08 0 10deg,
+      transparent 10deg 20deg
+    ),
+    radial-gradient(#9533db, #3f129d 75%);
+  box-shadow:
+    inset 0 0 0 6px #35116e,
+    0 7px #22094f,
+    0 16px 38px #16032766;
+}
+.poster:disabled {
+  opacity: 1;
+}
+.poster.price {
+  background:
+    repeating-conic-gradient(#ffffff08 0 10deg, transparent 10deg 20deg),
+    radial-gradient(#009789, #004936 90%);
+  border-color: #ffdc61;
+  box-shadow:
+    inset 0 0 0 6px #003a37,
+    0 7px #261347,
+    0 16px 38px #16032766;
+}
+.poster strong,
+.brand {
+  font: clamp(22px, 2.65vw, 38px)/1.08 Bungee;
+  transform: rotate(-3deg);
+  text-shadow: 0 4px #210540;
+}
+.poster strong em,
+.brand em {
+  font-style: normal;
+  color: #ffde48;
+}
+.poster span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.poster span:first-child {
+  border-radius: 50%;
+  background: #ffda4a;
+  padding: 12px;
+  color: #4b1789;
+  box-shadow: 0 4px #e78637;
+  transform: rotate(-12deg);
+}
+.poster.price span:first-child {
+  background: #fc4886;
+  color: white;
+  box-shadow: 0 4px #bb134e;
+}
+.poster span:first-child svg {
+  width: 38px;
+  height: 38px;
+}
+.joinPanel {
+  margin-top: 26px;
+  align-items: center;
+}
+.joinbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+}
+.joinbox h2 {
+  font: 50px/1 Anton;
+  letter-spacing: 0.06em;
+  margin: 8px 0 14px;
+}
+.joinbox button {
+  font-size: 14px;
+  padding: 8px 12px;
+}
+.roster .row {
+  justify-content: center;
+}
+.roster h3 {
+  margin: 16px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+body:has(.market) .sky {
+  background: radial-gradient(ellipse at top, #138279, #043736 55%, #00161f);
+}
+body:has(.market) .sky svg {
+  display: none;
+}
+body:has(.market) .sky:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-conic-gradient(
+    from 2deg at 50% 28%,
+    #ffeb9406 0deg 8deg,
+    transparent 8deg 16deg
+  );
+}
+body:has(.market) header {
+  padding: 18px 3vw;
+}
+body:has(.market) header :is(a, button),
+.market button,
+.market .chip {
+  background: #063f42;
+}
+.market {
+  padding-top: 74px;
+  --gold: #ffe16c;
+}
+.brand {
+  font-size: clamp(20px, 2.1vw, 31px);
+  transform: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-shadow: 0 3px #002120;
+  margin: 0 0 22px;
+}
+.brand svg {
+  color: #ff70a7;
+}
+.market .panel,
+.market .standings > div {
+  background: linear-gradient(145deg, #064644fa, #03252bf7);
+  border-color: #77e1c085;
+}
+.market .gold {
+  background: linear-gradient(#ffea83, #ffbf28);
+  color: #152a32;
+}
+.market .selected {
+  background: #05685b !important;
+}
+.market :is(select, input, textarea) {
+  background: #03242c;
+  border-color: #629389;
+}
+.market input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  display: inline-block;
+  accent-color: #ffca38;
+  margin: 0 7px 0 0;
+}
+.market p {
+  color: #bbdcd7;
+}
+.market a {
+  color: #99ecdd;
+}
+.market details {
+  text-align: left;
+  margin-top: 20px;
+  color: #bcf8e5;
+}
+.market summary {
+  cursor: pointer;
+}
+.market .between > label {
+  width: auto;
+}
+.setup {
+  align-items: center;
+  grid-template-columns: 0.9fr 1.2fr;
+}
+.setup button,
+.receipts {
+  margin: auto;
+}
+.modeGrid,
+.tiles,
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.modeGrid button {
+  margin: 0;
+  padding: 14px 4px;
+  flex-direction: column;
+  font-size: 16px;
+  gap: 4px;
+}
+.modeGrid span {
+  font-size: 13px;
+  color: #b4ddd0;
+}
+.modeGrid label {
+  margin: 6px 0;
+}
+.marketbar {
+  margin-bottom: 16px;
+}
+.marketbar button {
+  padding: 9px 13px;
+  font-size: 15px;
+}
+.clock {
+  background: #eb3476;
+  color: #fff;
+  border-radius: 50px;
+  font: 24px Anton;
+  letter-spacing: 0.04em;
+  padding: 6px 18px;
+  font-variant-numeric: tabular-nums;
+}
+.theater {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #ffdc60 !important;
+  outline: 4px dotted #ffe078;
+  outline-offset: -10px;
+  min-height: 35vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow:
+    0 0 30px #82e98733,
+    inset 0 0 35px #ffea731c;
+}
+.theater h2 {
+  font: clamp(24px, 3.6vw, 46px)/1.15 Bungee;
+  margin: 0 0 26px;
+}
+.theater h3 {
+  margin: 10px auto;
+}
+.products {
+  grid-template-columns: repeat(auto-fit, minmax(min(188px, 100%), 1fr));
+}
+.products > div,
+.tiles > div {
+  background: #031e259c;
+  border: 1px solid #ffffff29;
+  padding: 16px;
+  border-radius: 16px;
+  animation: pop 0.38s both;
+  animation-delay: var(--delay);
+}
+.products img {
+  width: 180px;
+  max-height: 180px;
+  object-fit: contain;
+  border-radius: 14px;
+}
+.productArt {
+  display: inline-grid;
+  place-items: center;
+  background: radial-gradient(circle at 36% 20%, #fff9ab, #ffd04e 60%, #eb8229);
+  color: #4f2440;
+  border-radius: 50%;
+  font: 58px "Noto Emoji";
+  width: 1.55em;
+  height: 1.55em;
+  border: 4px solid #fff3b3;
+  box-shadow:
+    0 5px #bd602c,
+    0 12px 32px #0004;
+  margin: 4px auto 14px;
+  animation: turn 5s ease-in-out infinite;
+}
+@keyframes turn {
+  0%,
+  100% {
+    transform: perspective(500px) rotateY(-17deg) rotate(-6deg);
+  }
+  50% {
+    transform: perspective(500px) rotateY(17deg) rotate(5deg);
+  }
+}
+.products p {
+  margin: 6px 0;
+}
+.products h3 {
+  font-size: 21px;
+}
+.products small {
+  font-size: 12px;
+}
+.products.solo > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5%;
+  padding: 30px;
+}
+.products.solo .productArt {
+  font-size: clamp(68px, 9vw, 115px);
+  margin: 0;
+  flex-shrink: 0;
+}
+.products.solo h3 {
+  font-size: clamp(26px, 3.3vw, 46px);
+  max-width: 740px;
+}
+.products.solo p {
+  font-size: 20px;
+}
+.products b {
+  font-size: 24px;
+}
+.tiles {
+  margin-top: 16px;
+}
+.tiles b {
+  display: block;
+  margin-top: 6px;
+}
+.jackpot {
+  display: block;
+  font: clamp(30px, 6vw, 84px)/1.15 Bungee;
+  color: var(--gold);
+  text-shadow: 0 5px #a44218;
+  overflow-wrap: anywhere;
+}
+.confetti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+.confetti i {
+  position: absolute;
+  width: 8px;
+  height: 16px;
+  background: #fc4386;
+  animation: fall 2.5s linear both;
+}
+.confetti i:nth-child(odd) {
+  background: #ffc124;
+}
+@keyframes fall {
+  from {
+    top: -5%;
+    transform: rotate(0);
+  }
+  to {
+    top: 105%;
+    transform: rotate(710deg);
+  }
+}
+.keypad {
+  width: min(100%, 390px);
+  margin: auto;
+}
+.keypad output {
+  display: block;
+  font: clamp(22px, 6.5vw, 36px) Anton;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+  margin: 10px auto;
+}
+.keypad > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.keypad button {
+  font-size: 23px;
+  font-weight: 800;
+  touch-action: manipulation;
+  padding: 8px;
+}
+.keypad .gold {
+  width: 100%;
+  margin: 12px auto;
+  font-size: 20px;
+}
+.theater .row {
+  margin: 18px auto;
+}
+.theater .big {
+  max-width: 42%;
+  padding: 10px;
+}
+.theater .winner {
+  margin: 12px auto;
+}
+@media (max-width: 800px) {
+  .games,
+  .joinPanel,
+  .setup {
+    grid-template-columns: 1fr;
+  }
+  .hub {
+    padding-top: 88px;
+  }
+  .hub > h2 {
+    margin-bottom: 14px;
+  }
+  .poster {
+    gap: 10px;
+    padding: 18px 6px;
+  }
+  .poster span:first-child {
+    display: none;
+  }
+  .poster span {
+    font-size: 14px;
+  }
+  .joinPanel {
+    gap: 4px;
+  }
+  .market .brand {
+    font-size: 16px;
+    gap: 6px;
+    margin: 8px auto 12px;
+    flex-wrap: wrap;
+  }
+  .market .brand svg {
+    display: none;
+  }
+  .market .marketbar {
+    margin-bottom: 8px;
+  }
+  .marketbar small {
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+  .clock {
+    font-size: 17px;
+    padding: 4px 11px;
+  }
+  .theater {
+    padding: 18px 14px;
+  }
+  .theater h2 {
+    font: 800 21px "Outfit Variable";
+    margin-bottom: 8px;
+  }
+  .products > div,
+  .products.solo > div {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    gap: 10px;
+    text-align: left;
+  }
+  .products.solo .productArt,
+  .products .productArt {
+    font-size: 30px;
+    border-width: 2px;
+    flex: none;
+    margin: 0;
+  }
+  .products img {
+    width: 75px;
+    max-height: 90px;
+  }
+  .products h3,
+  .products.solo h3 {
+    font-size: 17px;
+    margin: 3px 0;
+  }
+  .products p,
+  .products.solo p {
+    font-size: 14px;
+    line-height: 1.25;
+    margin: 2px auto;
+  }
+  .products small {
+    font-size: 10px;
+  }
+  .products {
+    gap: 4px;
+    grid-template-columns: 1fr;
+  }
+  .modeGrid,
+  .tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .market .standings > div,
+  .tiles > div {
+    font-size: 14px;
+    padding: 9px;
+  }
+  .joinbox .qr svg {
+    width: 112px;
+    height: 112px;
+  }
+  .joinbox {
+    gap: 12px;
+  }
+  .hub .roster:only-child {
+    grid-column: 1/-1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .market * {
+    animation: none !important;
+  }
+}
+.market .start {
+  margin: 10px auto 20px;
+}
+.topBid {
+  box-shadow: inset 0 0 0 2px var(--gold);
+}
+.receiptPrice {
+  display: inline-block;
+  animation: pop 0.35s calc(1.2s + var(--delay)) both;
+}
+@media (min-width: 801px) {
+  body:has(.screen .theater) header {
+    padding: 10px 2vw;
+  }
+  .screen:has(.theater) {
+    padding: 20px 0 10px;
+  }
+  .screen:has(.theater) .brand {
+    font-size: clamp(16px, 1.8vw, 25px);
+    margin: 0 auto 17px;
+    width: 54%;
+  }
+  .screen .theater {
+    padding: 24px 22px;
+  }
+  .screen .marketbar {
+    margin-bottom: 10px;
+  }
+  .screen .theater.revealed .products.solo > div {
+    padding: 10px 18px;
+  }
+  .screen .theater.revealed .productArt {
+    font-size: 38px;
+  }
+  .screen .theater.revealed .products.solo h3 {
+    font-size: 24px;
+  }
+  .screen .theater.revealed .products h3 {
+    font-size: 17px;
+    margin: 2px auto;
+  }
+  .screen .theater.revealed .products p {
+    font-size: 15px;
+    line-height: 1.2;
+    margin: 4px auto;
+  }
+  .screen .theater.revealed .products > div {
+    padding: 8px;
+  }
+  .screen .theater.revealed .products img {
+    max-height: 120px;
+  }
+  .screen .jackpot {
+    font-size: min(7vh, 5vw);
+  }
+  .screen .tiles {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    margin-top: 8px;
+    gap: 6px;
+  }
+  .screen .tiles > div {
+    padding: 8px;
+    font-size: 16px;
+  }
+  .screen .tiles b {
+    margin-top: 0;
+    font-size: 15px;
+  }
+  .screen .standings {
+    margin-top: 8px;
+    gap: 6px;
+  }
+  .screen .standings > div {
+    padding: 7px;
+    flex-basis: 90px;
+  }
+  .screen .standings b {
+    font-size: 18px;
+  }
+  .screen .theater .products a {
+    font-size: 14px;
+  }
+  .screen .theater .products small {
+    letter-spacing: 0.04em;
+  }
+}
+@media (min-width: 801px) and (max-width: 1060px) {
+  .screen:has(.theater) .brand {
+    width: 45%;
+  }
+  .screen .tiles {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .market .keypad button {
+    min-height: 44px;
+  }
+  .market .brand {
+    font-size: 14px;
+  }
+}
+header {
+  pointer-events: none;
+}
+header a,
+header button {
+  pointer-events: auto;
+}
+@media (min-width: 801px) {
+  .displayBoard .toolbar {
+    top: 11px;
+    max-height: 48px;
+  }
+  .displayBoard .toolbar button {
+    padding: 9px 12px;
+  }
+}

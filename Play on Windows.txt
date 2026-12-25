@@ -1,0 +1,67 @@
+FAMILY GAME NIGHT  |  Windows x64
+================================
+
+1. Right-click the downloaded ZIP and choose Extract All.
+2. Open the extracted Family Game Night folder. Double-click Start Family Game Night.bat.
+   Leave the window open. If your browser does not open, visit http://127.0.0.1:4317/?pick.
+   Use the new tab. Old Trivia Night bookmarks lead to the older game.
+3. If Windows asks about network access, allow it on your private home network.
+4. The PC opens Pick a game automatically. Put the PC display on the TV if you like.
+   Everyone joins from a phone on that Wi-Fi by scanning the QR and entering a nickname.
+   The PC operator can play too by joining on a phone.
+5. Pick a game on the PC. Change games from Game picker without reconnecting.
+
+EXPLAIN YOURSELF!
+
+Connect 3 to 12 phones. On the PC, choose Party mix for a first game or build
+a lineup of up to eight rounds. Players can add their own objects from phones.
+Click Open the case. No host is needed. The PC can pause, skip or finish play.
+
+Each player gets two cases on their phone. Write a funny explanation that ties
+all the objects together. Follow any private instruction. Lock in both answers
+before time runs out. When two answers appear on the TV, everyone except the
+authors votes on their phone. Names appear after voting. In the finale, everyone
+gets the same five objects and can vote for up to two other answers.
+
+Sunday Dinner, Family Roast and After Dark filter the built-in material only.
+Players' own words are unfiltered. Leave Save winners on PC checked to collect
+winning answers, prompts and nicknames in the Hall of Shame. This gallery is
+shared across rooms on the same PC. Turn saving off before play to skip it.
+
+THE PRICE IS PROBABLY WRONG
+
+Select Game Night for 20 scored rounds plus any family bonus purchases.
+Start show after 2 to 12 phones join. The PC runs the timers automatically.
+Use Pause to stop for a discussion, Close bids to advance or Skip item to discard a round.
+All prices are USD. Type dollars, including cents if needed. Tap Lock in price.
+Closest wins, even over the actual price. Precision and placement points stack.
+In Mystery Box, each new clue lowers the multiplier. The shopping cart and finale
+ask for totals. Set a points wager with the slider in the finale before locking in.
+Prices reflect the dates or estimates shown. Historical amounts use the original
+dollars. Source links after the reveal are optional and require internet.
+
+Before the show, tap Add a family purchase on your phone. A picture is optional.
+Cover price tags and personal info. The app resizes and re-encodes the image locally.
+Everyone except the contributor guesses for fun. You can hide the contributor's name,
+though the group may notice who is sitting out. Use the trash button on that phone
+before or after the show to delete the entry. Family Receipts plays just these items.
+
+TRIVIA NIGHT
+
+Select the host's nickname on the PC so the PC can serve as the public board.
+The host taps Customize to choose six categories or write clues, then starts play.
+Tap a dollar tile on the host phone, read the clue, open buzzers and judge the answer.
+The built-in games require no keys or accounts. Only optional AI trivia generation
+uses an online API, if configured separately via OPENAI_API_KEY on the PC.
+
+IF A PHONE CAN'T JOIN
+
+Use the same private Wi-Fi and turn off VPNs or guest isolation. If the computer
+has several network adapters, open http://YOUR-PC-IP:4317 on the phone, replacing
+YOUR-PC-IP with the Wi-Fi IPv4 address from Windows Settings > Network & internet.
+Choose Join a game and enter the four-digit code. Refresh the original tab to reconnect.
+
+Close the launcher window to stop the server. Use only on trusted home networks.
+Keep app/trivia.sqlite private. It holds room data, session credentials and submitted
+photos and saved answers locally between plays. To clear all rooms, close the server and remove that
+database file. Node.js is included in the app folder. No installation is needed.
